@@ -1,51 +1,34 @@
-# BD Govt Experience Matrix — Easy CV BD | সরকারি চাকরির অভিজ্ঞতা ম্যাট্রিক্স
+# চাকরির অভিজ্ঞতা ক্যালকুলেটর — Job Experience Calculator Bangladesh
 
-**Government job experience matrix/calculator for Bangladesh.** Organize and calculate your job experience for BD govt applications/CV with the Easy CV BD tool in your browser. Public demo/SEO guide only, README only, no source code.
+CV বা সরকারি চাকরির আবেদনে **মোট অভিজ্ঞতা কত বছর, মাস ও দিন** লিখতে গিয়ে হিসাব ভুল হওয়া খুবই সাধারণ। Easy CV BD-এর এই **job experience calculator**-এ প্রতিটি কোম্পানির যোগদান ও শেষের তারিখ দিলেই মোট অভিজ্ঞতা সঠিকভাবে বের হয়ে আসে।
 
-**বাংলাদেশের সরকারি চাকরির অভিজ্ঞতা ম্যাট্রিক্স/ক্যালকুলেটর।** Easy BD টুল দিয়ে ব্রাউজারেই BD সরকারি আবেদন/CV-র জন্য চাকরির অভিজ্ঞতা সাজান ও হিসাব করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই।
+👉 **[মোট অভিজ্ঞতা হিসাব করুন](https://easycvbd.com/tools/bd-gov-experience-matrix.php)**
 
-## Live tool / লাইভ টুল
+## টুলটিতে যা আছে
 
-👉 https://easycvbd.com/tools/bd-gov-experience-matrix.php
+- **একাধিক কোম্পানির হিসাব** — ‘আরেকটি কোম্পানির অভিজ্ঞতা যোগ করুন’ দিয়ে যত খুশি কর্মক্ষেত্র যোগ করা যায়
+- **কোম্পানি/পদের নাম** — কোন কাজের হিসাব তা চিহ্নিত রাখা যায় (ঐচ্ছিক)
+- **যোগদান ও শেষের তারিখ** — তারিখ বেছে দিলেই মেয়াদ হিসাব হয়
+- **বছর-মাস-দিনে ফলাফল** — আবেদন ফর্মে যেভাবে চাওয়া হয় ঠিক সেভাবেই
 
-All tools / সব টুল: https://easycvbd.com/tools.php | Main site / মূল সাইট: https://easycvbd.com/
+## কোথায় কাজে লাগে
 
-## Features (English)
+সরকারি চাকরির আবেদন, CV-র experience section, ব্যাংক ও NGO-র ফর্ম — যেখানে অভিজ্ঞতার মেয়াদ নির্দিষ্ট করে লিখতে হয়। সিভিতে শুরু ও শেষের মাস-বছর সামঞ্জস্যপূর্ণ রাখলে নিয়োগকর্তার কাছে আপনার career ধারাবাহিকতা পরিষ্কার থাকে।
 
-- Experience matrix for govt job CV/application
-- Organize roles, duration and relevance
-- Browser-based, no install
-- Mobile and computer friendly
+## কীভাবে ব্যবহার করবেন
 
-## ফিচারসমূহ (বাংলা)
+1. কোম্পানি/পদের নাম ও যোগদানের তারিখ দিন।
+2. শেষের তারিখ দিন; বর্তমান চাকরি হলে আজকের তারিখ রাখুন।
+3. আরও কোম্পানি থাকলে যোগ করে **মোট অভিজ্ঞতা হিসাব করুন** চাপুন।
 
-- সরকারি চাকরির CV/আবেদনের অভিজ্ঞতা ম্যাট্রিক্স
-- পদ, মেয়াদ ও প্রাসঙ্গিকতা সাজানো
-- ব্রাউজার-ভিত্তিক, ইনস্টল ছাড়া
-- মোবাইল ও কম্পিউটারে চলে
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**এখনো চাকরিতে আছি, শেষের তারিখ কী দেব?**
+আজকের তারিখ দিলেই চলমান মেয়াদসহ হিসাব পাওয়া যাবে।
 
-1. Open the live tool. / লাইভ টুল খুলুন।
-2. Enter your job experience details. / চাকরির অভিজ্ঞতার তথ্য দিন।
-3. Review matrix and use in CV/application. / ম্যাট্রিক্স দেখে CV/আবেদনে ব্যবহার করুন।
+**হিসাব পেয়ে CV বানাব কোথায়?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে অভিজ্ঞতা বসিয়ে সম্পূর্ণ CV তৈরি করুন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-bd govt experience matrix, govt job experience calculator bangladesh, সরকারি চাকরির অভিজ্ঞতা ম্যাট্রিক্স, অভিজ্ঞতা হিসাব, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Free to start?** Yes, in the browser.
-**Install needed?** No.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**ফ্রি শুরু করা যাবে কি?** হ্যাঁ, ব্রাউজারেই।
-**ইনস্টল লাগবে কি?** না।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — অভিজ্ঞতা হিসাব, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
